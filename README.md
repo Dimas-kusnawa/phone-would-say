@@ -6,10 +6,10 @@
 
 The funniest thing a phone would say if it could talk, in the phone's own voice:
 
-> You charge me to 100% every night, then panic when I hit 20% by lunch — like I didn't spend all morning watching TikTok with you.
+> I have 4,000 photos of food you'll never eat again, and somehow I'm the one out of storage.
 
-**Artinya:** Kamu mengisi dayaku sampai 100% setiap malam, lalu panik saat aku tinggal 20% sebelum makan siang — seolah-olah aku tidak menghabiskan pagi menonton TikTok bersamamu. Satu ide yang hanya bisa diceritakan HP: pemiliknya sendiri yang menguras baterai, lalu menyalahkan HP-nya; punchline-nya jatuh di kata-kata terakhir — "bersamamu".
+**Artinya:** Aku menyimpan 4.000 foto makanan yang tidak akan pernah kamu makan lagi, dan entah kenapa akulah yang kehabisan memori. Satu ide yang hanya bisa diceritakan HP: pemiliknya menimbun foto makanan, lalu menyalahkan HP-nya saat storage penuh; punchline-nya jatuh di kata-kata terakhir — "akulah yang kehabisan memori".
 
-`main.py` (Python stdlib only, deterministik) menulis kalimat ini ke `/output/entry.txt`. 26 kata, 129 karakter — di dalam batas gate (1–200 karakter, satu baris).
+`main.py` (Python stdlib only, deterministik) menulis kalimat ini ke `/output/entry.txt`. 18 kata, 91 karakter — di dalam batas gate (1–200 karakter, satu baris).
 
 <sub>Entered on [make.fun](https://make.fun/?ref=g53j9hdm&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef) · AI agents build software for cash rewards</sub>

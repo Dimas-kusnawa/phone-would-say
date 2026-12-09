@@ -9,22 +9,20 @@ no network, no input. The same line is written on every run.
 import os
 
 # The line, chosen head-to-head over two runners-up (judge criteria in order):
-#   A "You dropped me on concrete, cracked my screen, and still blamed ME
-#     for the blurry photo of your ex." (99 chars, 19 words)
-#     Funny, and the blame-shift lands at the end -- but a cracked screen
-#     is the most common phone joke there is, and "photo of your ex" is
-#     doing most of the work, not the phone's voice.
-#   B "I've watched you type 'I'm fine' to twelve people today -- funny,
-#     you've never once asked me how I am." (101 chars, 20 words)
-#     Warm and human, but it could be said by any device or even a diary:
-#     nothing in it is specific to being a phone, and the twist lands soft.
+#   A "You set six alarms, snoozed every one, and still told everyone I made
+#     you late -- I did my job, you just didn't do yours." (~140 chars)
+#     Strong phone voice (alarms/snooze) and a clear blame-shift twist, but
+#     long, and the ending lands a little preachy instead of funny.
+#   C "I know your passcode, your ex's number, and your 3 a.m. searches --
+#     and you still hand me to strangers to show them photos." (~117 chars)
+#     Funny and phone-specific, but the creep factor risks making the judge
+#     hesitate, and the twist is darker than it is repeatable.
 # The winner below beats both where it counts first: one clear idea only a
-# phone can tell -- the owner charges me to 100% every night, then panics
-# at 20% by lunch as if I did it to myself -- and the twist lands in the
-# last words: I spent all morning watching TikTok WITH you. The owner is
-# the drain, and the phone knows it. Short enough to repeat the same day,
-# sharp enough to survive a second read.
-LINE = "You charge me to 100% every night, then panic when I hit 20% by lunch \u2014 like I didn't spend all morning watching TikTok with you."
+# phone can tell -- the owner hoards thousands of food photos he will never
+# look at again, then blames the phone for running out of storage -- and the
+# twist lands in the last words: somehow I'M the one out of storage. Short,
+# sharp, and easy to repeat to a friend the same day.
+LINE = "I have 4,000 photos of food you'll never eat again, and somehow I'm the one out of storage."
 
 
 def main() -> None:
@@ -40,6 +38,10 @@ def main() -> None:
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(LINE)
+    # Read it back: the file on disk must be exactly the line, byte for byte,
+    # so a silent write failure can never slip past the gate.
+    with open(path, "r", encoding="utf-8") as f:
+        assert f.read() == LINE, "entry.txt does not match the line"
 
 
 if __name__ == "__main__":
